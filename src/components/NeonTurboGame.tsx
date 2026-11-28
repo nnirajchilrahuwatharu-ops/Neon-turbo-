@@ -1608,9 +1608,7 @@ export const NeonTurboGame: React.FC = () => {
     <div className="flex flex-col items-center justify-center w-full max-w-[420px] mx-auto select-none">
       {/* Main Arcade Container */}
       <div
-        className={`relative w-full aspect-[2/3] rounded-2xl overflow-hidden border-2 border-[#00f3ff]/80 bg-[#12122b] ${
-          isPlayActive ? 'max-h-[calc(100dvh-112px)]' : 'max-h-[calc(100dvh-28px)]'
-        }`}
+        className="relative w-screen h-dvh max-w-none max-h-none overflow-hidden bg-[#12122b]"
         style={{
           boxShadow: '0 0 32px rgba(0, 243, 255, 0.24), inset 0 0 24px rgba(0, 0, 0, 0.5)',
         }}
